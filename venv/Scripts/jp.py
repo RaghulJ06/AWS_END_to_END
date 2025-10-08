@@ -1,4 +1,4 @@
-#!D:\AWS_1\venv\python.exe
+#!D:\AWS_1\venv\Scripts\python.exe
 
 import sys
 import json
